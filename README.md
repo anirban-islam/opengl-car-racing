@@ -120,12 +120,6 @@ The interface uses dark slate panels, a teal accent and muted, natural colours f
 | Grass | `#3D6B4F` |
 | Player car | `#0EA5E9` |
 
-## Before you submit
+## Author
 
-Put your own name and student ID in the two lines near the top of `main.cpp`.
-They appear on the main menu:
-
-```cpp
-static const char* DEVELOPER_NAME = "Your Name";
-static const char* STUDENT_ID     = "ID: 000-000-000";
-```
+Developed by **Anirban Islam Emon** (ID 242311202, Section F).

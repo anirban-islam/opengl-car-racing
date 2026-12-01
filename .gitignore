@@ -5,3 +5,6 @@ highway_rush.exe
 
 # local save data
 highscore.dat
+
+# submission report (kept out of the repo)
+report/

@@ -48,8 +48,9 @@
 // =====================================================================
 //  1. CONFIGURATION   (edit your name / ID before submitting)
 // =====================================================================
-static const char* DEVELOPER_NAME = "Your Name";
-static const char* STUDENT_ID     = "ID: 000-000-000";
+static const char* DEVELOPER_NAME = "Anirban Islam Emon";
+static const char* STUDENT_ID     = "ID: 242311202";
+static const char* SECTION        = "Section: F";
 
 static const int   WIN_W = 1000;               // logical canvas width
 static const int   WIN_H = 700;                // logical canvas height
@@ -1127,7 +1128,8 @@ static void drawMenu() {
     setColor(Pal::AMBER);
     drawTextCentered(cx, top - 478, buf, FONT_12);
     setColor(Pal::TEXT_MUTED);
-    std::string credit = std::string("Developed by ") + DEVELOPER_NAME + "   |   " + STUDENT_ID;
+    std::string credit = std::string("Developed by ") + DEVELOPER_NAME + "   |   " + STUDENT_ID
+                       + "   |   " + SECTION;
     drawTextCentered(cx, top - 506, credit, FONT_10);
 }
 
