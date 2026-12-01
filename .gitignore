@@ -1,0 +1,7 @@
+# build output
+highway_rush
+highway_rush.exe
+*.o
+
+# local save data
+highscore.dat
