@@ -4,6 +4,15 @@ Highway Rush is an animated, interactive car racing game for a Computer Graphics
 It is written in C++ using OpenGL, GLU and GLUT (freeglut). Everything you see is drawn
 with OpenGL primitives in [main.cpp](main.cpp). The game uses no image files or textures.
 
+## Gameplay video
+
+![Gameplay: level up, coins, night mode and a crash](media/gameplay.gif)
+
+The GIF is a 17-second highlight. The full 34-second video, from the menu to the
+game-over screen, is [media/gameplay.webm](media/gameplay.webm).
+
+## Screenshots
+
 ![Menu](screenshots/menu.png)
 
 | Day | Night |
